@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MarsScout for Etsy (火星选品 · Etsy版)</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; color: #18181b; background: #f8f8fa; line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 40px auto; background: #fff; border: 1px solid #e4e4e7; border-radius: 18px; padding: 36px 40px; }
+    h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
+    .sub { color: #71717a; font-size: 13px; margin-bottom: 24px; }
+    h2 { font-size: 16px; margin: 22px 0 8px; }
+    p, li { font-size: 14px; color: #3f3f46; }
+    .badge { display: inline-block; background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Local-First · Zero Tracking</span>
+    <h1>Privacy Policy — MarsScout for Etsy</h1>
+    <div class="sub">Last Updated: December 19, 2026 · Applies to Chrome Extension "火星选品 · Etsy版 (MarsScout for Etsy)"</div>
+
+    <h2>1. Core Principle: 100% Local Processing</h2>
+    <p>MarsScout for Etsy is built with a strict local-first architecture. We do not operate any backend database, user tracking server, or analytics telemetry. We never collect, store, sell, or share your browsing history, Etsy account credentials, or personal identity.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <ul>
+      <li><strong>Tracked Shops & Preferences:</strong> Shops you choose to monitor, language preferences, and overlay toggle settings are stored solely in your browser's local storage (<code>chrome.storage.local</code>).</li>
+      <li><strong>User-Provided AI API Key (BYOK):</strong> If you choose to use optional AI features (Review Pain-Point Mining, Visual Audit, Counter Listing Generator), your API key is saved only in your local browser storage and sent directly from your browser to the AI provider you select (Google Gemini, OpenAI, DeepSeek, or your custom endpoint).</li>
+    </ul>
+
+    <h2>3. Permissions Justification</h2>
+    <ul>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Read publicly visible product titles, prices, images, and reviews on the Etsy page you actively open.</li>
+      <li><code>sidePanel</code>: Display research results cleanly alongside Etsy pages.</li>
+      <li><code>storage</code>: Persist your tracked shops and settings locally on your machine.</li>
+      <li><code>downloads</code>: Save your exported CSV spreadsheets and image ZIP archives to your device.</li>
+      <li>Host access (<code>etsy.com</code>, <code>etsystatic.com</code>): Parse public Etsy shop/search/listing pages and extract dominant HEX colors from public product thumbnails locally via Canvas.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Affiliation</h2>
+    <p>MarsScout for Etsy is an independent tool and is not affiliated with, endorsed by, or sponsored by Etsy, Inc. The term "Etsy" is a trademark of Etsy, Inc.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have any privacy questions or data deletion requests (note: uninstalling the extension immediately clears all local storage), contact us at: <strong>support@marsscout.app</strong> (replace with your real support email before submission).</p>
+  </div>
+</body>
+</html>
